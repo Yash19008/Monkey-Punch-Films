@@ -1,0 +1,49 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment and secrets
+.env
+.env.*
+*.local
+
+# PHP / web project artifacts
+/vendor/
+composer.lock
+wp-config.php
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+cache/
+tmp/
+tmp.*
+
+# XAMPP / local server temp files
+xampp/
+phpmyadmin/
+
+# Build / generated files
+node_modules/
+coverage/
+dist/
+build/
+
+# User uploads or local content that should not be versioned
+uploads/
+media/
+private/
+img/
+videos/
+
+# Windows shell clutter
+$RECYCLE.BIN/
